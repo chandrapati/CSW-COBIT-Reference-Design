@@ -477,9 +477,9 @@ Many enterprises map COBIT to ISO/IEC 27001 or NIST SP 800-53. CSW technical evi
 
 ## Appendix B — Related Frameworks
 
-- [NIST SP 800-53 Rev 5](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-53/CSW-NIST-800-53-Technical-Runbook.md) — detailed security control language often used alongside COBIT in regulated enterprises.
-- [ISO/IEC 27001:2022](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/ISO-27001-2022/CSW-ISO27001-Technical-Runbook.md) — ISMS audits frequently pair with COBIT governance reviews.
-- [NIST SP 800-207](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-207/CSW-NIST-800-207-Technical-Runbook.md) — zero trust architecture patterns underpinning segmentation evidence for **DSS05.02**.
+- [NIST SP 800-53 Rev 5](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-53/CSW-NIST-800-53-Reference-Design.md) — detailed security control language often used alongside COBIT in regulated enterprises.
+- [ISO/IEC 27001:2022](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/ISO-27001-2022/CSW-ISO27001-Reference-Design.md) — ISMS audits frequently pair with COBIT governance reviews.
+- [NIST SP 800-207](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-207/CSW-NIST-800-207-Reference-Design.md) — zero trust architecture patterns underpinning segmentation evidence for **DSS05.02**.
 
 
 - [UK NCSC CAF v3.2](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/UK-NCSC-CAF/caf-mapping.md) — APO13 is the reuse path for CAF A1 governance telemetry.
@@ -498,4 +498,4 @@ Many enterprises map COBIT to ISO/IEC 27001 or NIST SP 800-53. CSW technical evi
 
 ---
 
-*Part of the Cisco Secure Workload compliance reference-design series. Umbrella index: [CSW-Compliance-Mapping](https://github.com/chandrapati/CSW-Compliance-Reference-Designs).*
+*Part of the Cisco Secure Workload compliance reference-design series. Umbrella index: [CSW-Compliance-Reference-Designs](https://github.com/chandrapati/CSW-Compliance-Reference-Designs).*
